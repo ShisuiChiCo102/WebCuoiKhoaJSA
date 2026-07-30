@@ -5,8 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const counters = document.querySelectorAll('.counter');
   let allCards = [];
 
-  // === 1. GỌI API TỪ JSON-SERVER ===
-  const API_URL = 'http://localhost:3000/cards';
+  // === 1. GỌI DỮ LIỆU TỪ FILE JSON ===
+  const API_URL = './cards.json';
 
   fetch(API_URL)
     .then(res => {
@@ -14,8 +14,8 @@ document.addEventListener('DOMContentLoaded', () => {
       return res.json();
     })
     .then(data => {
-      allCards = data;
-      renderCards(data);
+      allCards = data.cards || data; // hỗ trợ cả 2 kiểu json
+      renderCards(allCards);
       initCounters();
       setupSearch();
     })
@@ -23,12 +23,9 @@ document.addEventListener('DOMContentLoaded', () => {
       console.error('Lỗi API:', err);
       grid.innerHTML = `
         <div style="grid-column:1/-1; text-align:center; padding:2rem; color:#e74c3c; font-family:sans-serif;">
-          <p>Không thể kết nối đến server!</p>
-          <p><strong>Chạy lệnh:</strong></p>
-          <code style="background:#eee; padding:0.5rem 1rem; border-radius:4px; font-size:0.9rem;">
-            npx json-server cards.json --port 3000
-          </code>
-          <br><br>
+          <p>Không thể tải dữ liệu!</p>
+          <p>Kiểm tra lại file <strong>cards.json</strong> có nằm cùng thư mục không.</p>
+          <br>
           <button onclick="location.reload()" style="padding:8px 16px; background:#e74c3c; color:white; border:none; border-radius:4px; cursor:pointer;">
             Thử lại
           </button>
