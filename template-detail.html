@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết giao diện - Haravan</title>
+  <link rel="icon" href="image/logo_web-removebg-preview.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="header__logo">
+        <img src="image/logo_web-removebg-preview.png" alt="Haravan"> Haravan
+      </a>
+      <nav class="header__nav">
+        <a href="templates.html">Giao diện</a>
+        <a href="enterprise.html">Doanh nghiệp</a>
+        <a href="pricing.html">Bảng giá</a>
+      </nav>
+      <div class="header__actions">
+        <a href="login.html" class="btn-login">Đăng nhập</a>
+        <button class="btn-cta" onclick="location.href='register.html'">Bắt đầu miễn phí</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="template-detail-section">
+    <div class="container">
+      <div class="template-detail" id="detail-container">
+        <!-- Dữ liệu sẽ được load bằng JS -->
+        <div style="text-align:center;padding:100px;font-size:20px;color:#666;">
+          Đang tải thông tin giao diện...
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__col"><h4>Sản phẩm</h4><ul><li><a href="templates.html">Giao diện</a></li><li><a href="pricing.html">Bảng giá</a></li></ul></div>
+      <div class="footer__col"><h4>Hỗ trợ</h4><ul><li><a href="#">Hướng dẫn</a></li><li><a href="#">Liên hệ</a></li></ul></div>
+    </div>
+    <div class="footer__bottom">© 2025 Haravan Clone. All rights reserved.</div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="template-detail.js"></script>
+</body>
+</html>

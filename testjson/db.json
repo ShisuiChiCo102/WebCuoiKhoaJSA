@@ -1,0 +1,39 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Sữa tươi Vinamilk 1L",
+      "price": 28000,
+      "stock": 24,
+      "desc": "Sữa tươi nguyên chất"
+    },
+    {
+      "id": "2",
+      "name": "Sữa chua uống",
+      "price": 15000,
+      "stock": 40,
+      "desc": "Sữa chua uống mát"
+    },
+    {
+      "id": "3",
+      "name": "Sữa bột Kid",
+      "price": 320000,
+      "stock": 12,
+      "desc": "Dành cho trẻ em"
+    },
+    {
+      "id": "91fa",
+      "name": "Bẩn mắt vl",
+      "price": 12,
+      "stock": 5,
+      "desc": "ok"
+    },
+    {
+      "id": "9a64",
+      "name": "Vương Bửu Thạch",
+      "price": 1,
+      "stock": 1,
+      "desc": "1"
+    }
+  ]
+}

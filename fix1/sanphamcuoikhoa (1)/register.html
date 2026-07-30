@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký - Haravan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="image/logo_web-removebg-preview.png" type="image/png">
+</head>
+<body>
+  
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="header__logo">
+        <img src="image/logo_web-removebg-preview.png" alt="Haravan"> Haravan
+      </a>
+    </div>
+  </header>
+
+  <!-- Register Form -->
+  <section class="form-page">
+    <div class="form-container">
+      <h2 style="text-align: center; margin-bottom: 1.5rem; font-size: 1.8rem;">Đăng ký miễn phí</h2>
+      <form id="registerForm">
+        <div class="form-group">
+          <label>Họ tên</label>
+          <input type="text" id="name" placeholder="Nguyễn Văn A" required>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="email" placeholder="nhap@email.com" required>
+        </div>
+        <div class="form-group">
+          <label>Mật khẩu</label>
+          <input type="password" id="password" placeholder="Tối thiểu 6 ký tự" required minlength="6">
+        </div>
+        <div class="form-group">
+          <label>Xác nhận mật khẩu</label>
+          <input type="password" id="confirmPassword" placeholder="Nhập lại mật khẩu" required>
+        </div>
+        <button type="submit" class="btn-submit">Tạo tài khoản</button>
+      </form>
+      <p style="text-align: center; margin-top: 1rem; font-size: 0.9rem;">
+        Bằng việc đăng ký, bạn đồng ý với <a href="#" style="color: #007bff;">Điều khoản dịch vụ</a>
+      </p>
+      <p style="text-align: center; margin-top: 1rem; font-size: 0.9rem;">
+        Đã có tài khoản? <a href="login.html" style="color: #007bff;">Đăng nhập</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">© 2025 Haravan Clone. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    // ==================== ĐĂNG KÝ + LƯU THẬT VÀO API ====================
+document.getElementById('registerForm').addEventListener('submit', async function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim().toLowerCase();
+  const password = document.getElementById('password').value;
+  const confirmPassword = document.getElementById('confirmPassword').value;
+  const btn = this.querySelector('button');
+  const oldText = btn.textContent;
+
+  // Kiểm tra cơ bản
+  if (!name || !email || !password) {
+    return alert('Vui lòng điền đầy đủ thông tin!');
+  }
+  if (password !== confirmPassword) {
+    return alert('Mật khẩu xác nhận không khớp!');
+  }
+  if (password.length < 6) {
+    return alert('Mật khẩu phải từ 6 ký tự trở lên!');
+  }
+
+  btn.textContent = 'Đang tạo tài khoản...';
+  btn.disabled = true;
+
+  try {
+    // 1. Kiểm tra email đã tồn tại chưa
+    const checkRes = await fetch('http://localhost:3000/users');
+    const users = await checkRes.json();
+
+    if (users.some(u => u.gmail && u.gmail.toLowerCase() === email)) {
+      alert('Email này đã được đăng ký rồi!');
+      return;
+    }
+
+    // 2. Tạo user mới (mặc định role là customer)
+    const newUser = {
+      name: name,
+      gmail: email,
+      password: password,  
+      role: "customer"     
+    };
+
+    const res = await fetch('http://localhost:3000/users', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(newUser)
+    });
+
+    if (!res.ok) throw new Error('Lỗi server');
+
+    const savedUser = await res.json();
+
+    // 3. Đăng nhập luôn sau khi đăng ký thành công
+    localStorage.setItem('haravan_user', JSON.stringify({
+      name: savedUser.name,
+      gmail: savedUser.gmail,
+      role: savedUser.role  // ← Đảm bảo lưu cả role (sẽ là "customer")
+    }));
+
+    alert(`Đăng ký thành công! Chào mừng ${name} đến với Haravan!`);
+    window.location.href = 'index.html';
+
+  } catch (err) {
+    console.error(err);
+    alert('Lỗi kết nối server. Hãy chắc chắn json-server đang chạy!');
+  } finally {
+    btn.textContent = oldText;
+    btn.disabled = false;
+  }
+});
+  </script>
+</body>
+</html>

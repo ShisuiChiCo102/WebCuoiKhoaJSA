@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập - Haravan</title>
+  <link rel="icon" href="image/logo_web-removebg-preview.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="header__logo">
+        <img src="image/logo_web-removebg-preview.png" alt="Haravan"> Haravan
+      </a>
+    </div>
+  </header>
+
+  <!-- Login Form -->
+  <section class="form-page">
+    <div class="form-container">
+      <h2 style="text-align: center; margin-bottom: 1.5rem; font-size: 1.8rem;">Đăng nhập</h2>
+      <form id="loginForm">
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="nhap@email.com" required>
+        </div>
+        <div class="form-group">
+          <label>Mật khẩu</label>
+          <input type="password" placeholder="••••••••" required>
+        </div>
+        <button type="submit" class="btn-submit">Đăng nhập</button>
+      </form>
+      <p style="text-align: center; margin-top: 1rem;">
+        Chưa có tài khoản? <a href="register.html" style="color: #007bff;">Đăng ký ngay</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">© 2025 Haravan Clone. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+ <script>
+function login(email, password, callback) {
+  fetch('http://localhost:3000/users')
+      .then(function(response) {
+      if (!response.ok) throw new Error('Server lỗi');
+      return response.json(); 
+    })
+    .then(function(users) {
+      var user = users.find(function(u) {
+        return u.gmail === email && u.password === password;
+      });
+
+      if (user) {
+        var loggedUser = { name: user.name, gmail: user.gmail, role: user.role };
+        localStorage.setItem('haravan_user', JSON.stringify(loggedUser));
+        callback({ success: true, user: loggedUser });
+      } else {
+        callback({ success: false, message: 'Email hoặc mật khẩu sai!' });
+      }
+    })
+    .catch(function(error) {
+      console.error('Lỗi login:', error);
+      callback({ success: false, message: 'Không kết nối được server!' });
+    });
+}
+
+// Form submit
+document.getElementById('loginForm').addEventListener('submit', function(e) { 
+  e.preventDefault();
+
+  var email = this.querySelector('input[type="email"]').value.trim();
+  var password = this.querySelector('input[type="password"]').value;
+
+  var btn = this.querySelector('button[type="submit"]');
+  var old = btn.textContent;
+  btn.textContent = 'Đang đăng nhập...';
+  btn.disabled = true;
+
+  login(email, password, function(result) {
+    if (result.success) {
+      if (result.user.role === 'admin') {
+        window.location.href = 'admin.html';
+      } else {
+        alert('Xin chào ' + result.user.name + '!');
+        window.location.href = 'index.html';
+      }
+    } else {
+      alert(result.message);
+    }
+
+    btn.textContent = old;
+    btn.disabled = false;
+  });
+});
+</script>
+</script>
+</body>
+</html>

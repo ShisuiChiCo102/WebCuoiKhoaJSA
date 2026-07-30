@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haravan - 400+ Giao diện</title>
+  <link rel="icon" href="image/logo_web-removebg-preview.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="header__logo">
+        <img src="image/logo_web-removebg-preview.png" alt="Haravan"> Haravan
+      </a>
+      <nav class="header__nav">
+        <a href="templates.html">Giao diện</a>
+        <a href="enterprise.html">Doanh nghiệp</a>
+        <a href="pricing.html">Bảng giá</a>
+      </nav>
+      <div class="header__actions">
+        <a href="login.html" class="btn-login">Đăng nhập</a>
+        <button class="btn-cta" onclick="location.href='register.html'">Bắt đầu miễn phí</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1 class="hero__title"><strong>400+ Giao diện</strong> website bán hàng và doanh nghiệp đẹp mắt, chuyên nghiệp</h1>
+      <p class="hero__desc">Từ những thiết kế website tinh tế, hiện đại cho đến những phong cách trẻ trung, năng động...</p>
+      <div class="hero__search">
+        <input type="text" placeholder="Tìm giao diện">
+        <button>🔍</button>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat__number"><span class="counter">0</span></div>
+          <div class="stat__label">Giao diện</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number"><span class="counter">0</span></div>
+          <div class="stat__label">Doanh nghiệp tin dùng</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="templates">
+    <div class="container">
+      <div class="templates__header">
+        <h2>Khám phá bộ sưu tập</h2>
+        <p>Hơn 400 mẫu được thiết kế chuyên nghiệp</p>
+      </div>
+      <div class="templates__grid">
+        <div class="template-card">
+          <div class="template-card__thumb">
+            <img src="image/top-giao-dien-website-thoi-trang-2.webp" alt="">
+            <span class="badge">Mới</span>
+          </div>
+          <div class="template-card__body">
+            <h3>Shop Thời Trang</h3>
+            <div class="tags"><span class="tag">Thời trang</span><span class="tag">Bán lẻ</span></div>
+          </div>
+        </div>
+        <!-- Thêm 5-10 card nữa tương tự, hoặc dùng JS load -->
+        <div class="template-card"><div class="template-card__thumb"><img src="image/poco-food-wordpress-theme.jpg" alt=""></div><div class="template-card__body"><h3>Ẩm Thực</h3><div class="tags"><span class="tag">Ẩm thực</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__col"><h4>Sản phẩm</h4><ul><li><a href="templates.html">Giao diện</a></li><li><a href="pricing.html">Bảng giá</a></li></ul></div>
+      <div class="footer__col"><h4>Hỗ trợ</h4><ul><li><a href="#">Hướng dẫn</a></li><li><a href="#">Liên hệ</a></li></ul></div>
+    </div>
+    <div class="footer__bottom">© 2025 Haravan Clone. All rights reserved.</div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="load.js"></script>
+</body>
+</html>

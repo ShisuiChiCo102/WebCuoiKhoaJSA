@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haravan - 400+ Giao diện</title>
+  <link rel="icon" href="image/logo_web-removebg-preview.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="header__logo">
+        <img src="image/logo_web-removebg-preview.png" alt="Haravan"> Haravan
+      </a>
+      <nav class="header__nav">
+        <a href="templates.html">Giao diện</a>
+        <a href="enterprise.html">Doanh nghiệp</a>
+        <a href="pricing.html">Bảng giá</a>
+      </nav>
+      <div class="header__actions">
+        <a href="login.html" class="btn-login">Đăng nhập</a>
+        <button class="btn-cta" onclick="location.href='register.html'">Bắt đầu miễn phí</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1 class="hero__title"><strong>400+ Giao diện</strong> website bán hàng và doanh nghiệp đẹp mắt, chuyên nghiệp</h1>
+      <p class="hero__desc">Từ những thiết kế website tinh tế, hiện đại cho đến những phong cách trẻ trung, năng động...</p>
+      <div class="hero__search">
+        <input type="text" placeholder="Tìm giao diện">
+        <button>🔍</button>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat__number"><span class="counter">0</span></div>
+          <div class="stat__label">Giao diện</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number"><span class="counter">0</span></div>
+          <div class="stat__label">Doanh nghiệp tin dùng</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="templates">
+    <div class="container">
+      <div class="templates__header">
+        <h2>Khám phá bộ sưu tập</h2>
+        <p>Hơn 400 mẫu được thiết kế chuyên nghiệp</p>
+      </div>
+      <div class="templates__grid">
+        <div class="template-card">
+          <div class="template-card__thumb">
+            <img src="image/top-giao-dien-website-thoi-trang-2.webp" alt="">
+            <span class="badge">Mới</span>
+          </div>
+          <div class="template-card__body">
+            <h3>Shop Thời Trang</h3>
+            <div class="tags"><span class="tag">Thời trang</span><span class="tag">Bán lẻ</span></div>
+          </div>
+        </div>
+        <!-- Thêm 5-10 card nữa tương tự, hoặc dùng JS load -->
+        <div class="template-card"><div class="template-card__thumb"><img src="image/poco-food-wordpress-theme.jpg" alt=""></div><div class="template-card__body"><h3>Ẩm Thực</h3><div class="tags"><span class="tag">Ẩm thực</span></div></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="multichannel-section">
+  <div class="container">
+    <h2 class="section-title">
+      Bán hàng đa kênh dễ dàng<br>
+      <span>Doanh nghiệp, nhà bán hàng mở rộng kênh bán nhanh chóng, tăng doanh thu vượt trội</span>
+    </h2>
+
+    <div class="tab-menu">
+      <button class="tab active" data-tab="website">Website</button>
+      <button class="tab" data-tab="social">Social Commerce</button>
+      <button class="tab" data-tab="livestream">Livestream</button>
+      <button class="tab" data-tab="store">Chuỗi cửa hàng</button>
+      <button class="tab" data-tab="ecommerce">Sàn TMĐT</button>
+    </div>
+
+    <div class="tab-content">
+      <div class="tab-panel active" id="website">
+        <ul>
+          <li>Tạo website đa kênh đơn giản, chuẩn SEO</li>
+          <li>Thanh toán thông minh, chốt đơn dễ dàng</li>
+          <li>Đo lường tỷ lệ chuyển đổi đa kênh, tối ưu hiệu suất quảng cáo và bán hàng</li>
+          <li>Theo dõi hiệu quả chiến dịch từ nhiều kênh tiếp thị khác nhau với các công cụ tích hợp: Google Analytics, TikTok pixel, Meta pixel, CAPL...</li>
+          <li>Thu hút khách hàng tự nhiên nhờ blog chuẩn SEO</li>
+        </ul>
+      </div>
+      <div class="tab-panel" id="social"><p>Social Commerce đang cập nhật...</p></div>
+      <div class="tab-panel" id="livestream"><p>Livestream đang cập nhật...</p></div>
+      <div class="tab-panel" id="store"><p>Chuỗi cửa hàng đang cập nhật...</p></div>
+      <div class="tab-panel" id="ecommerce"><p>Sàn TMĐT đang cập nhật...</p></div>
+    </div>
+
+    <div class="cta-button">
+      <a href="pricing.html" class="btn-start">Bắt đầu miễn phí</a>
+    </div>
+  </div>
+</section>
+<section class="feature-section">
+  <h2 class="feature-title">
+    Bùng nổ doanh thu với loạt tính năng mới<br>
+    <span>Tăng giá trị đơn hàng, tối ưu chuyển đổi, giữ chân khách hàng dài lâu</span>
+  </h2>
+
+  <!-- Slider rỗng, sẽ được JS render -->
+  <div class="feature-slider" id="featureSlider"></div>
+
+  <div class="feature-cta">
+    <a href="pricing.html" class="btn-start">Bắt đầu miễn phí</a>
+  </div>
+</section>
+  <footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__col">
+        <h4>Giải pháp</h4>
+        <ul>
+          <li><a href="#">Bán hàng trên Website</a></li>
+          <li><a href="#">Bán hàng trên Social</a></li>
+          <li><a href="#">Bán hàng Livestream</a></li>
+          <li><a href="#">Bán hàng tại cửa hàng</a></li>
+          <li><a href="#">Bán hàng trên sàn TMĐT</a></li>
+          <li><a href="#">CRM Marketing</a></li>
+          <li><a href="#">Loyalty Marketing</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Về Haravan</h4>
+        <ul>
+          <li><a href="#">Giới thiệu</a></li>
+          <li><a href="#">Học viện</a></li>
+          <li><a href="#">Tin tức</a></li>
+          <li><a href="#">Sự kiện</a></li>
+          <li><a href="#">Liên hệ</a></li>
+          <li><a href="#">Tuyển dụng</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Hợp tác</h4>
+        <ul>
+          <li><a href="#">Đối tác</a></li>
+          <li><a href="#">Báo chí</a></li>
+          <li><a href="#">Đại lý</a></li>
+          <li><a href="#">Affiliate</a></li>
+          <li><a href="#">Developer Portal</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Liên hệ</h4>
+        <p>Tổng đài hỗ trợ: <strong>1900.636.099</strong><br>8h00 - 21h00 từ Thứ Hai - Chủ nhật</p>
+        <p>Hotline tư vấn dịch vụ: <strong>0708.789.886</strong></p>
+        <p>Trụ sở chính: Tầng 6, 182 Lê Đại Hành, Phường Phú Thọ, TP. Hồ Chí Minh</p>
+        <p>Văn phòng Hà Nội: Tầng 3, Tòa nhà Artemis, Số 3 Lê Trọng Tấn, Phường Phương Liệt, TP. Hà Nội</p>
+      </div>
+     <div class="footer__col">
+  <div class="footer__row">
+    <div class="footer__subcol">
+      <h4>Ứng dụng di động</h4>
+      <a href="#"><img src="appstore.png" alt="App Store"></a>
+      <a href="#"><img src="googleplay.png" alt="Google Play"></a>
+    </div>
+    <div class="footer__subcol">
+      <h4>Chứng chỉ</h4>
+      <img src="iso27001.png" alt="ISO 27001">
+      <img src="tuvnord.png" alt="TUV NORD">
+    </div>
+  </div>
+</div>
+    </div>
+    <div class="footer__social">
+      <a href="https://www.facebook.com/thach.vuong.650131/" target="_blank"><img src="image/logo/facebook-logo.png" alt="Facebook"></a>
+      <a href="https://www.youtube.com/@thachbuu-pe8xm" target="_blank"><img src="image/logo/OIP-removebg-preview.png" alt="YouTube"></a>
+      <a href="https://www.instagram.com/sadboydatinh2810/" target="_blank"><img src="image/logo/instagram-icon-logo-free-png.webp" alt="Instagram"></a>
+      <a href="https://www.linkedin.com/" target="_blank"><img src="image/logo/linkedin-logo-linkedin-icon-transparent-free-png.webp" alt="LinkedIn"></a>
+      <a href="https://id.zalo.me/account?continue=https%3A%2F%2Fchat.zalo.me%2F" target="_blank"><img src="image/logo/zalo.png" alt="Zalo"></a>
+      <a href="https://www.facebook.com/thach.vuong.650131/" target="_blank"><img src="image/logo/mess.png" alt="Messenger"></a>
+    </div>
+    <div class="footer__bottom">
+      <a href="#">Chính sách bảo mật</a> | <a href="#">Điều khoản dịch vụ</a>
+      <p>© 2025 Haravan Clone. All rights reserved.</p>
+      <img src="image/logo/512x512.570fa0e340274a6593ffdd31138bf23c.ai.1-removebg-preview.png" alt="Đã thông báo Bộ Công Thương">Đã thông báo Bộ Công Thương
+    </div>
+  </div>
+</footer>
+  <script src="main.js"></script>
+  <script src="load.js"></script>
+  <script>
+  // Load dữ liệu từ file JSON
+  fetch('cards.json')
+    .then(res => res.json())
+    .then(data => {
+      const slider = document.getElementById('featureSlider');
+      slider.innerHTML = ''; // clear nội dung tĩnh
+
+      // dùng key mới "slide-cards"
+      const slides = data["slide-cards"] || [];
+      slides.forEach(card => {
+        const el = document.createElement('article');
+        el.className = 'feature-card';
+        el.innerHTML = `
+          <div class="card-media">
+            <img src="${card.image}" alt="${card.title}">
+          </div>
+          <div class="card-body">
+            <h3>${card.title} ${card.badge ? `<span class="new">${card.badge}</span>` : ''}</h3>
+            <p>${card.description}</p>
+          </div>
+        `;
+        slider.appendChild(el);
+      });
+
+      // giữ nguyên drag scroll
+      let isDown = false;
+      let startX = 0;
+      let scrollLeft = 0;
+
+      slider.addEventListener('mousedown', (e) => {
+        isDown = true;
+        slider.classList.add('dragging');
+        startX = e.pageX - slider.offsetLeft;
+        scrollLeft = slider.scrollLeft;
+      });
+
+      slider.addEventListener('mouseleave', () => { 
+        isDown = false; 
+        slider.classList.remove('dragging'); 
+      });
+      slider.addEventListener('mouseup', () => { 
+        isDown = false; 
+        slider.classList.remove('dragging'); 
+      });
+
+      slider.addEventListener('mousemove', (e) => {
+        if (!isDown) return;
+        e.preventDefault();
+        const x = e.pageX - slider.offsetLeft;
+        const walk = (x - startX) * 1;
+        slider.scrollLeft = scrollLeft - walk;
+      });
+
+      // Support touch drag (mobile)
+      let touchStartX = 0;
+      let touchScrollLeft = 0;
+
+      slider.addEventListener('touchstart', (e) => {
+        touchStartX = e.touches[0].pageX;
+        touchScrollLeft = slider.scrollLeft;
+      }, { passive: true });
+
+      slider.addEventListener('touchmove', (e) => {
+        const x = e.touches[0].pageX;
+        const walk = (x - touchStartX) * 1;
+        slider.scrollLeft = touchScrollLeft - walk;
+      }, { passive: true });
+    });
+</script>
+</body>
+</html>

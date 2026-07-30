@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Vương Bửu Thạch",
+      "gmail": "buuthach@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "2",
+      "name": "Admin",
+      "gmail": "admin@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "5bef",
+      "name": "Vương Bửu Thạch",
+      "gmail": "bt@aaa.com",
+      "password": "123456"
+    }
+  ]
+}

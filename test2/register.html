@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head><title>Đăng ký</title></head>
+<body>
+  <h1>ĐĂNG KÝ</h1>
+  <form id="regForm">
+    Họ tên: <input type="text" id="name" required><br><br>
+    Email: <input type="email" id="email" required><br><br>
+    Mật khẩu: <input type="password" id="pass" required minlength="6"><br><br>
+    <button type="submit">Đăng ký</button>
+  </form>
+  <p><a href="index.html">Quay lại trang chủ</a></p>
+
+  <script>
+    document.getElementById('regForm').onsubmit = async (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const pass = document.getElementById('pass').value;
+
+      // Kiểm tra email trùng
+      const check = await fetch('http://localhost:3000/users');
+      const users = await check.json();
+      if (users.some(u => u.gmail === email)) {
+        return alert('Email đã tồn tại!');
+      }
+
+      // Thêm user mới
+      await fetch('http://localhost:3000/users', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({name, gmail: email, password: pass})
+      });
+
+      // Đăng nhập luôn
+      localStorage.setItem('haravan_user', JSON.stringify({name, gmail: email}));
+      alert('Đăng ký thành công!');
+      location.href = 'index.html';
+    };
+  </script>
+</body>
+</html>

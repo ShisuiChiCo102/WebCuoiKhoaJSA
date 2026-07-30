@@ -1,0 +1,115 @@
+{
+  "cards": [
+    {
+      "id": 1,
+      "title": "Shop Thời Trang",
+      "image": "image/top-giao-dien-website-thoi-trang-2.webp",
+      "tags": [
+        "Thời trang",
+        "Nữ",
+        "Bán lẻ"
+      ],
+      "badge": "Mới"
+    },
+    {
+      "id": 2,
+      "title": "Ẩm Thực & Nhà Hàng",
+      "image": "image/poco-food-wordpress-theme.jpg",
+      "tags": [
+        "Ẩm thực",
+        "F&B"
+      ],
+      "badge": null
+    },
+    {
+      "id": 3,
+      "title": "Mỹ Phẩm Cao Cấp",
+      "image": "image/giai-phap-thiet-ke-website-my-pham-5.webp",
+      "tags": [
+        "Mỹ phẩm",
+        "Làm đẹp"
+      ],
+      "badge": "Hot"
+    },
+    {
+      "id": 4,
+      "title": "Điện Tử Thông Minh",
+      "image": "image/OIP.jpg",
+      "tags": [
+        "Công nghệ",
+        "Điện tử"
+      ],
+      "badge": null
+    },
+    {
+      "id": 5,
+      "title": "Nội Thất Sang Trọng",
+      "image": "image/noithat30.jpg",
+      "tags": [
+        "Nội thất",
+        "Nhà cửa"
+      ],
+      "badge": "Premium"
+    },
+    {
+      "id": 6,
+      "title": "Thực Phẩm Sạch",
+      "image": "image/thiet-ke-website-thuc-pham-sach-1024x632.jpeg",
+      "tags": [
+        "Thực phẩm",
+        "Organic"
+      ],
+      "badge": null
+    }
+  ],
+  "users": [
+    {
+      "name": "Vương Bửu Thạch",
+      "gmail": "buuthach@gmail.com",
+      "password": "bt@12345"
+    },
+    {
+      "name": "Somebody",
+      "gmail": "acb@gmail.com",
+      "password": "12312312"
+    }
+  ],
+  "temp": [
+    {"id": 1, "title": "Thời Trang Nữ Cao Cấp", "image": "image/top-giao-dien-website-thoi-trang-2.webp", "tags": ["Thời trang", "Nữ"], "badge": "Mới"},
+    {"id": 2, "title": "Ẩm Thực & Nhà Hàng", "image": "image/poco-food-wordpress-theme.jpg", "tags": ["Ẩm thực", "F&B"], "badge": "Hot"},
+    {"id": 3, "title": "Mỹ Phẩm Thiên Nhiên", "image": "image/giai-phap-thiet-ke-website-my-pham-5.webp", "tags": ["Mỹ phẩm", "Làm đẹp"], "badge": "Premium"},
+    {"id": 4, "title": "Điện Máy - Công Nghệ", "image": "image/OIP.jpg", "tags": ["Công nghệ", "Điện tử"], "badge": null},
+    {"id": 5, "title": "Nội Thất Hiện Đại", "image": "image/noithat30.jpg", "tags": ["Nội thất", "Nhà cửa"], "badge": "Mới"},
+    {"id": 6, "title": "Thực Phẩm Sạch Organic", "image": "image/thiet-ke-website-thuc-pham-sach-1024x632.jpeg", "tags": ["Thực phẩm", "Organic"], "badge": null},
+    {"id": 7, "title": "Trang Sức & Đồng Hồ", "image": "", "tags": ["Trang sức", "Phụ kiện"], "badge": "Hot"},
+    {"id": 8, "title": "Gym & Fitness", "image": "image/gym-theme.jpg", "tags": ["Thể thao", "Fitness"], "badge": null},
+    {"id": 9, "title": "Coffee Shop Sang Trọng", "image": "image/coffee-shop.jpg", "tags": ["Cafe", "F&B"], "badge": "Mới"},
+    {"id": 10, "title": "Spa & Thẩm Mỹ Viện", "image": "image/spa-theme.jpg", "tags": ["Spa", "Làm đẹp"], "badge": "Premium"},
+    {"id": 11, "title": "Khách Sạn & Resort", "image": "image/hotel-theme.jpg", "tags": ["Du lịch", "Khách sạn"], "badge": null},
+    {"id": 12, "title": "Shop Mẹ & Bé", "image": "image/kids-shop.jpg", "tags": ["Mẹ & Bé", "Trẻ em"], "badge": "Hot"},
+    {"id": 13, "title": "Thời Trang Nam", "image": "image/nam-thoi-trang.jpg", "tags": ["Thời trang", "Nam"], "badge": null},
+    {"id": 14, "title": "Nhà Sách Online", "image": "image/bookstore.jpg", "tags": ["Sách", "Giáo dục"], "badge": "Mới"},
+    {"id": 15, "title": "Đồ Gia Dụng", "image": "image/do-gia-dung.jpg", "tags": ["Gia dụng", "Nhà cửa"], "badge": null},
+    {"id": 16, "title": "Siêu Thị Mini", "image": "image/sieuthi-mini.jpg", "tags": ["Bán lẻ", "Tạp hóa"], "badge": "Hot"},
+    {"id": 17, "title": "Thú Cưng Pet Shop", "image": "image/petshop.jpg", "tags": ["Thú cưng", "Pet"], "badge": null},
+    {"id": 18, "title": "Đồng Hồ Cao Cấp", "image": "image/dongho.jpg", "tags": ["Đồng hồ", "Phụ kiện"], "badge": "Premium"},
+    {"id": 19, "title": "Nước Hoa Chính Hãng", "image": "image/nuochoa.jpg", "tags": ["Nước hoa", "Làm đẹp"], "badge": "Mới"},
+    {"id": 20, "title": "Bánh Ngọt & Bakery", "image": "image/bakery.jpg", "tags": ["Bánh ngọt", "F&B"], "badge": null},
+    {"id": 21, "title": "Cửa Hàng Xe Máy", "image": "image/xe-may.jpg", "tags": ["Ô tô - Xe máy"], "badge": null},
+    {"id": 22, "title": "Thời Trang Trẻ Em", "image": "image/kids-fashion.jpg", "tags": ["Trẻ em", "Thời trang"], "badge": "Hot"},
+    {"id": 23, "title": "Đồ Chơi Trẻ Em", "image": "image/dochoi.jpg", "tags": ["Đồ chơi", "Trẻ em"], "badge": null},
+    {"id": 24, "title": "Vali & Túi Xách", "image": "image/vali-tui.jpg", "tags": ["Phụ kiện", "Du lịch"], "badge": "Mới"},
+    {"id": 25, "title": "Nha Khoa Hiện Đại", "image": "image/nhakhoa.jpg", "tags": ["Y tế", "Nha khoa"], "badge": null},
+    {"id": 26, "title": "Cây Cảnh & Vườn Nhà", "image": "image/caycanh.jpg", "tags": ["Cây cảnh", "Nhà vườn"], "badge": "Premium"},
+    {"id": 27, "title": "Điện Thoại & Phụ Kiện", "image": "image/dienthoai.jpg", "tags": ["Công nghệ", "Điện thoại"], "badge": "Hot"},
+    {"id": 28, "title": "Quần Áo Thể Thao", "image": "image/sport-fashion.jpg", "tags": ["Thể thao", "Thời trang"], "badge": null},
+    {"id": 29, "title": "Hoa Tươi Online", "image": "image/hoatuoi.jpg", "tags": ["Hoa", "Quà tặng"], "badge": "Mới"},
+    {"id": 30, "title": "Văn Phòng Phẩm", "image": "image/vanphongpham.jpg", "tags": ["Văn phòng", "Học tập"], "badge": null},
+    {"id": 31, "title": "Mắt Kính Cao Cấp", "image": "image/matkinh.jpg", "tags": ["Mắt kính", "Thời trang"], "badge": null},
+    {"id": 32, "title": "Đồ Da Thật", "image": "image/doda.jpg", "tags": ["Da thật", "Thời trang"], "badge": "Premium"},
+    {"id": 33, "title": "Nội Thất Văn Phòng", "image": "image/noithat-vp.jpg", "tags": ["Nội thất", "Văn phòng"], "badge": null},
+    {"id": 34, "title": "Đồ Điện Gia Dụng", "image": "image/diengiadung.jpg", "tags": ["Gia dụng", "Điện máy"], "badge": "Hot"},
+    {"id": 35, "title": "Thực Phẩm Nhập Khẩu", "image": "image/nhapkhau.jpg", "tags": ["Thực phẩm", "Nhập khẩu"], "badge": "Mới"},
+    {"id": 36, "title": "Yoga & Thiền", "image": "image/yoga-theme.jpg", "tags": ["Yoga", "Sức khỏe"], "badge": null}
+  ]
+}

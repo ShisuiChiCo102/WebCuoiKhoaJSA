@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bảng giá - Haravan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="image/logo_web-removebg-preview.png" type="image/png">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="header__logo">
+        <img src="image/logo_web-removebg-preview.png" alt="Haravan"> Haravan
+      </a>
+      <nav class="header__nav">
+        <a href="templates.html">Giao diện</a>
+        <a href="enterprise.html">Doanh nghiệp</a>
+        <a href="pricing.html">Bảng giá</a>
+      </nav>
+      <div class="header__actions">
+        <a href="login.html" class="btn-login">Đăng nhập</a>
+        <button class="btn-cta" onclick="location.href='register.html'">Bắt đầu miễn phí</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1 class="hero__title">Chọn gói <strong>phù hợp</strong> với bạn</h1>
+      <p class="hero__desc">Thanh toán linh hoạt, hủy bất kỳ lúc nào.</p>
+    </div>
+  </section>
+
+  <!-- Pricing Grid -->
+<section class="pricing">
+  <div class="container">
+    <div class="pricing__grid">
+      <!-- Gói Miễn phí (nút 1) -->
+      <div class="pricing__card">
+        <h3>Miễn phí</h3>
+        <p style="font-size: 2rem; font-weight: 700; color: #28a745;">0đ</p>
+        <p>/tháng</p>
+        <ul style="text-align: left; margin: 1.5rem 0; list-style: none;">
+          <li style="margin: 0.5rem 0;">0 website</li>
+          <li style="margin: 0.5rem 0;">0 giao diện</li>
+          <li style="margin: 0.5rem 0;">Hỗ trợ email</li>
+        </ul>
+        <button class="btn-cta" style="width: 100%;" onclick="window.location.href='index.html'">
+          Dùng miễn phí
+        </button>
+      </div>
+
+      <!-- Gói Pro (nút 2) - Có kiểm tra đăng nhập -->
+      <div class="pricing__card popular">
+        <div style="background: #007bff; color: white; padding: 0.5rem; border-radius: 50px 50px 0 0; margin: -2rem -2rem 1rem; font-size: 0.9rem;">
+          Phổ biến nhất
+        </div>
+        <h3>Pro</h3>
+        <p style="font-size: 2rem; font-weight: 700; color: #007bff;">499.000đ</p>
+        <p>/tháng</p>
+        <ul style="text-align: left; margin: 1.5rem 0; list-style: none;">
+          <li style="margin: 0.5rem 0;">Website không giới hạn</li>
+          <li style="margin: 0.5rem 0;">400+ giao diện</li>
+          <li style="margin: 0.5rem 0;">Hỗ trợ 24/7</li>
+          <li style="margin: 0.5rem 0;">Tích hợp POS, CRM</li>
+        </ul>
+        <button class="btn-cta" style="width: 100%;" onclick="handleProClick()">
+          Chọn Pro
+        </button>
+      </div>
+
+      <!-- Gói Enterprise (nút 3) - Có kiểm tra đăng nhập -->
+      <div class="pricing__card">
+        <h3>Enterprise</h3>
+        <p style="font-size: 2rem; font-weight: 700; color: #ffc107;">Liên hệ</p>
+        <p>/tháng</p>
+        <ul style="text-align: left; margin: 1.5rem 0; list-style: none;">
+          <li style="margin: 0.5rem 0;">Tùy chỉnh theo yêu cầu</li>
+          <li style="margin: 0.5rem 0;">Đội ngũ hỗ trợ riêng</li>
+          <li style="margin: 0.5rem 0;">Tích hợp ERP, API</li>
+        </ul>
+        <button class="btn-cta" style="width: 100%;" onclick="handleEnterpriseClick()">
+          Liên hệ
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__col"><h4>Sản phẩm</h4><ul><li><a href="templates.html">Giao diện</a></li><li><a href="pricing.html">Bảng giá</a></li></ul></div>
+      <div class="footer__col"><h4>Hỗ trợ</h4><ul><li><a href="#">Hướng dẫn</a></li><li><a href="#">Liên hệ</a></li></ul></div>
+    </div>
+    <div class="footer__bottom">© 2025 Haravan Clone. All rights reserved.</div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

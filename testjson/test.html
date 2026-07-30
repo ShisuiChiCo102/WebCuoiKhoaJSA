@@ -1,0 +1,258 @@
+<!--
+File: milk-store.html
+Description: Single-file demo frontend for a milk shop that reads/writes to a json-server-backed db.json.
+
+How to run:
+1) Install json-server (if you don't have it):
+   npm install -g json-server
+2) Create a file named db.json next to this HTML with the sample content below (or copy the sample into a db.json):
+
+{
+  "products": [
+    { "id": 1, "name": "Sữa tươi Vinamilk 1L", "price": 28000, "stock": 24, "desc": "Sữa tươi nguyên chất" },
+    { "id": 2, "name": "Sữa chua uống", "price": 15000, "stock": 40, "desc": "Sữa chua uống mát" },
+    { "id": 3, "name": "Sữa bột Kid", "price": 320000, "stock": 12, "desc": "Dành cho trẻ em" }
+  ]
+}
+
+3) Start json-server:
+   json-server --watch db.json --port 3000
+   (API root will be http://localhost:3000, products endpoint: /products)
+4) Serve this HTML file from a simple server (so fetch works). For example use Live Server (VSCode) or python:
+   python -m http.server 5500
+   open http://localhost:5500/milk-store.html
+
+Notes:
+- This frontend expects a RESTful API with endpoints:
+  GET /products
+  POST /products
+  PUT /products/:id
+  DELETE /products/:id
+- json-server provides all these automatically.
+-->
+
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Milk Shop — Quản lý sản phẩm</title>
+  <style>
+    /* Simple, clean layout */
+    :root{--accent:#0f62fe;--muted:#666}
+    body{font-family:Inter, system-ui, Arial, sans-serif;background:#f6f8fb;margin:0;color:#1f2937}
+    header{background:white;padding:18px 28px;box-shadow:0 1px 0 rgba(16,24,40,.04);display:flex;align-items:center;justify-content:space-between}
+    h1{font-size:18px;margin:0}
+    main{padding:28px;max-width:1100px;margin:24px auto}
+    .toolbar{display:flex;gap:12px;align-items:center}
+    .btn{background:var(--accent);color:white;padding:8px 12px;border-radius:8px;border:none;cursor:pointer}
+    .btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(15,98,254,.12)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:18px}
+    .card{background:white;border-radius:12px;padding:14px;box-shadow:0 6px 18px rgba(3,10,30,.03);display:flex;flex-direction:column;gap:8px}
+    .card .title{font-weight:600}
+    .price{font-weight:700}
+    .muted{color:var(--muted);font-size:13px}
+    .card .actions{margin-top:auto;display:flex;gap:8px}
+    .small{padding:6px 8px;border-radius:8px;border:1px solid #e6eefc;background:#fff;cursor:pointer}
+
+    /* modal */
+    .overlay{position:fixed;inset:0;background:rgba(2,6,23,.4);display:none;align-items:center;justify-content:center;padding:20px}
+    .overlay.open{display:flex}
+    .modal{background:white;border-radius:12px;padding:18px;max-width:600px;width:100%;box-shadow:0 14px 40px rgba(3,10,30,.2)}
+    .row{display:flex;gap:12px}
+    label{font-size:13px;color:var(--muted);margin-bottom:6px}
+    input[type=text], input[type=number], textarea{width:100%;padding:8px;border-radius:8px;border:1px solid #e6eefc}
+    .form-grid{display:grid;grid-template-columns:1fr 120px;gap:12px}
+    footer.modal-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+
+    /* responsive */
+    @media (max-width:640px){.form-grid{grid-template-columns:1fr}header,main{padding:14px}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Milk Shop — Quản lý bán sữa</h1>
+    <div class="toolbar">
+      <input id="search" placeholder="Tìm sản phẩm..." style="padding:8px;border-radius:8px;border:1px solid #e6eefc" />
+      <button class="btn" id="btnAdd">+ Thêm sản phẩm</button>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="muted">Danh sách sản phẩm</div>
+      <div id="list" class="grid"></div>
+    </section>
+  </main>
+
+  <!-- modal add / edit -->
+  <div id="overlay" class="overlay">
+    <div class="modal" role="dialog" aria-modal="true">
+      <h2 id="modalTitle">Thêm sản phẩm</h2>
+      <div style="margin-top:12px">
+        <div class="form-grid">
+          <div>
+            <label for="name">Tên</label>
+            <input id="name" type="text" />
+          </div>
+          <div>
+            <label for="price">Giá (VND)</label>
+            <input id="price" type="number" />
+          </div>
+        </div>
+        <div style="margin-top:10px">
+          <label for="stock">Số lượng tồn</label>
+          <input id="stock" type="number" />
+        </div>
+        <div style="margin-top:10px">
+          <label for="desc">Mô tả</label>
+          <textarea id="desc" rows="3"></textarea>
+        </div>
+
+        <footer class="modal-actions">
+          <button id="cancel" class="small">Hủy</button>
+          <button id="save" class="btn">Lưu</button>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // cấu hình endpoint API (json-server)
+    const API_URL = 'http://localhost:3000/products';
+
+    const listEl = document.getElementById('list');
+    const btnAdd = document.getElementById('btnAdd');
+    const overlay = document.getElementById('overlay');
+    const modalTitle = document.getElementById('modalTitle');
+    const saveBtn = document.getElementById('save');
+    const cancelBtn = document.getElementById('cancel');
+    const searchInput = document.getElementById('search');
+
+    // form fields
+    const fldName = document.getElementById('name');
+    const fldPrice = document.getElementById('price');
+    const fldStock = document.getElementById('stock');
+    const fldDesc = document.getElementById('desc');
+
+    let products = [];
+    let editingId = null;
+
+    async function loadProducts(){
+      try{
+        const res = await fetch(API_URL);
+        products = await res.json();
+        renderList(products);
+      }catch(e){
+        listEl.innerHTML = '<div class="muted">Không thể kết nối API. Hãy chắc json-server đang chạy trên http://localhost:3000</div>';
+        console.error(e);
+      }
+    }
+
+    function currency(n){
+      return n.toLocaleString('vi-VN') + '₫';
+    }
+
+    function renderList(items){
+      const q = (searchInput.value||'').toLowerCase().trim();
+      const shown = items.filter(p => p.name.toLowerCase().includes(q) || (p.desc||'').toLowerCase().includes(q));
+      listEl.innerHTML = shown.map(p => `
+        <div class="card" data-id="${p.id}">
+          <div class="title">${escapeHtml(p.name)}</div>
+          <div class="muted">${escapeHtml(p.desc||'')}</div>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div class="price">${currency(p.price)}</div>
+            <div class="muted">Tồn: ${p.stock}</div>
+          </div>
+          <div class="actions">
+            <button class="small" onclick="openEdit('${p.id}')">Sửa</button>
+            <button class="small" onclick="removeProduct('${p.id}')">Xóa</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // helpers
+    function escapeHtml(str){
+      return String(str).replace(/[&<>"']/g, function(s){return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":"&#39;"})[s]});
+    }
+
+    // modal control
+    function openModal(){ overlay.classList.add('open'); }
+    function closeModal(){ overlay.classList.remove('open'); editingId = null; }
+
+    btnAdd.addEventListener('click', ()=>{
+      editingId = null; modalTitle.textContent = 'Thêm sản phẩm';
+      fldName.value = ''; fldPrice.value = '';
+      fldStock.value = ''; fldDesc.value = '';
+      openModal();
+    });
+
+    cancelBtn.addEventListener('click', ()=> closeModal());
+
+    saveBtn.addEventListener('click', async ()=>{
+      const name = fldName.value.trim();
+      const price = Number(fldPrice.value) || 0;
+      const stock = Number(fldStock.value) || 0;
+      const desc = fldDesc.value.trim();
+      if(!name){ alert('Vui lòng nhập tên sản phẩm'); return; }
+
+      if(editingId){
+        // PUT /products/:id
+        try{
+          const res = await fetch(API_URL+`/${editingId}`, {
+            method:'PUT', headers:{'Content-Type':'application/json'},
+            body: JSON.stringify({name, price, stock, desc})
+          });
+          if(!res.ok) throw new Error('Lỗi cập nhật');
+          await loadProducts(); closeModal();
+        }catch(e){ alert('Lỗi khi cập nhật: '+e.message); }
+      }else{
+        // POST /products
+        try{
+          const res = await fetch(API_URL, {
+            method:'POST', headers:{'Content-Type':'application/json'},
+            body: JSON.stringify({name, price, stock, desc})
+          });
+          if(!res.ok) throw new Error('Lỗi thêm mới');
+          await loadProducts(); closeModal();
+        }catch(e){ alert('Lỗi khi thêm: '+e.message); }
+      }
+    });
+
+    async function openEdit(id){
+      // fetch single product and fill form
+      try{
+        const res = await fetch(API_URL+`/${id}`);
+        if(!res.ok) throw new Error('Không tìm thấy sản phẩm');
+        const p = await res.json();
+        editingId = id; modalTitle.textContent = 'Sửa sản phẩm';
+        fldName.value = p.name || '';
+        fldPrice.value = p.price || '';
+        fldStock.value = p.stock || '';
+        fldDesc.value = p.desc || '';
+        openModal();
+      }catch(e){ alert('Lỗi: '+e.message); }
+    }
+
+    async function removeProduct(id){
+      if(!confirm('Bạn có chắc muốn xóa sản phẩm này?')) return;
+      try{
+        const res = await fetch(API_URL+`/${id}`, {method:'DELETE'});
+        if(!res.ok) throw new Error('Xóa thất bại');
+        await loadProducts();
+      }catch(e){ alert('Lỗi xóa: '+e.message); }
+    }
+
+    // expose some functions to inline onclick attributes
+    window.openEdit = openEdit;
+    window.removeProduct = removeProduct;
+
+    // search
+    searchInput.addEventListener('input', ()=> renderList(products));
+
+    // initial load
+    loadProducts();
+  </script>
+</body>
+</html>

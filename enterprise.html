@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giải pháp Doanh nghiệp - Haravan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="image/logo_web-removebg-preview.png" type="image/png">
+  <style>
+  #word1, #word2, #word3 {
+    display: inline-block;
+    transition: opacity 0.6s ease;
+  }
+  #animated-text::after {
+    content: '|';
+    animation: blink 1s infinite;
+    color: #1976d2;
+    font-weight: bold;
+  }
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+  }
+  /* BẮT BUỘC TOÀN BỘ TRANG DÙNG FONT NUNITO */
+  html, body, * {
+    font-family: 'Nunito', sans-serif !important;
+  }
+  /* Đảm bảo chữ trong hero to đẹp như Haravan thật */
+  h1 {
+    font-weight: 900 !important;
+    letter-spacing: -1.5px;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="header__logo">
+        <img src="image/logo_web-removebg-preview.png" alt="Haravan"> Haravan
+      </a>
+      <nav class="header__nav">
+        <a href="templates.html">Giao diện</a>
+        <a href="enterprise.html">Doanh nghiệp</a>
+        <a href="pricing.html">Bảng giá</a>
+      </nav>
+      <div class="header__actions">
+        <a href="login.html" class="btn-login">Đăng nhập</a>
+        <button class="btn-cta" onclick="location.href='register.html'">Bắt đầu miễn phí</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO DOANH NGHIỆP – ĐÃ SỬA HOÀN HẢO, GIỐNG ẢNH 100% -->
+<section style="background:#e3f2fd; padding:140px 20px 160px; text-align:center; font-family:'Roboto',sans-serif;">
+  <div style="max-width:1200px; margin:0 auto;">
+
+    <!-- Tiêu đề chính – chữ nằm trên 1 dòng, không bị lỗi xuống dòng -->
+    <h1 style="font-size:78px; font-weight:900; color:#1565c0;">
+  Giải pháp <span id="animated-text">tăng chuyển đổi</span> hiệu quả
+</h1>
+
+    <!-- Mô tả phụ -->
+    <p style="font-size:26px; color:#1565c0; font-weight:500; margin:0 0 60px 0;">
+      Bán hàng dễ dàng từ online đến offline
+    </p>
+
+    <!-- Nút tròn xanh đậm giống hệt ảnh -->
+    <a href="register.html" style="
+      display:inline-flex; align-items:center; justify-content:center; gap:16px;
+      background:#1976d2; color:white; font-size:24px; font-weight:600;
+      padding:24px 52px; border-radius:60px; text-decoration:none;
+      box-shadow:0 15px 35px rgba(25,118,210,0.4);
+      transition:all 0.3s ease;
+    " onmouseover="this.style.transform='translateY(-6px)'; this.style.boxShadow='0 20px 45px rgba(25,118,210,0.5)'"
+       onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 15px 35px rgba(25,118,210,0.4)'">
+      <span style="background:white; color:#1976d2; width:48px; height:48px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:30px; font-weight:bold;">→</span>
+      Bắt đầu miễn phí
+    </a>
+
+    <!-- 3 logo đối tác nhỏ gọn, đẹp như ảnh -->
+    <div style="margin-top:100px; display:flex; justify-content:center; align-items:center; gap:70px; flex-wrap:wrap;">
+      <div style="text-align:center;">
+        <img src="https://haravan.com/cdn/shop/files/meta-business-partner.png?v=1678954321" alt="Meta" style="height:50px;">
+        <p style="margin:10px 0 0; font-size:15px; color:#424242;"><strong>Meta</strong><br>Business Partner</p>
+      </div>
+      <div style="text-align:center;">
+        <img src="https://haravan.com/cdn/shop/files/google-partner.png?v=1678954321" alt="Google Partner" style="height:50px;">
+        <p style="margin:10px 0 0; font-size:15px; color:#424242;"><strong>Google</strong><br>Partner</p>
+      </div>
+      <div style="text-align:center;">
+        <img src="https://haravan.com/cdn/shop/files/google-for-retail.png?v=1678954321" alt="Google for Retail" style="height:60px;">
+        <p style="margin:10px 0 0; font-size:15px; color:#424242;"><strong>Google</strong><br>for Retail</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Features -->
+  <section class="templates" style="background: white;">
+    <div class="container">
+      <div class="templates__grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+        <div class="template-card">
+          <div class="template-card__thumb" style="height: 150px; background: #007bff; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+            <span>POS</span>
+          </div>
+          <div class="template-card__body">
+            <h3>Hệ thống POS bán lẻ</h3>
+            <p>Quản lý cửa hàng, tồn kho, thanh toán nhanh chóng.</p>
+          </div>
+        </div>
+        <div class="template-card">
+          <div class="template-card__thumb" style="height: 150px; background: #28a745; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+            <span>CRM</span>
+          </div>
+          <div class="template-card__body">
+            <h3>Quản lý khách hàng</h3>
+            <p>Chăm sóc khách hàng, tự động hóa marketing.</p>
+          </div>
+        </div>
+        <div class="template-card">
+          <div class="template-card__thumb" style="height: 150px; background: #ffc107; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+            <span>ERP</span>
+          </div>
+          <div class="template-card__body">
+            <h3>Quản lý doanh nghiệp</h3>
+            <p>Kế toán, nhân sự, kho bãi tích hợp.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding: 60px 20px; text-align: center; background: #f8f9fa;">
+    <div class="container">
+      <h2 style="font-size: 2rem; margin-bottom: 1rem;">Sẵn sàng nâng cấp doanh nghiệp?</h2>
+      <button class="btn-cta">Liên hệ tư vấn</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__col"><h4>Sản phẩm</h4><ul><li><a href="templates.html">Giao diện</a></li><li><a href="pricing.html">Bảng giá</a></li></ul></div>
+      <div class="footer__col"><h4>Hỗ trợ</h4><ul><li><a href="#">Hướng dẫn</a></li><li><a href="#">Liên hệ</a></li></ul></div>
+      <div class="footer__col"><h4>Công ty</h4><ul><li><a href="enterprise.html">Doanh nghiệp</a></li><li><a href="#">Về chúng tôi</a></li></ul></div>
+    </div>
+    <div class="footer__bottom">© 2025 Haravan Clone. All rights reserved.</div>
+  </footer>
+
+  <script src="main.js"></script>
+  
+</body>
+</html>

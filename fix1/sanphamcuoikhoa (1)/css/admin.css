@@ -1,0 +1,84 @@
+/* ===== Base ===== */
+body {
+  font-family: 'Nunito', sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* ===== Header ===== */
+.header {
+  background: #007bff;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header__logo img {
+  height: 30px;
+  vertical-align: middle;
+}
+.header__nav a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+.header__nav a:hover {
+  text-decoration: none; /* bỏ underline khi hover */
+  color: #ffeb3b;        /* ví dụ đổi màu chữ khi hover */
+}
+
+/* ===== Section Titles ===== */
+.section-title {
+  font-size: 22px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.admin-main {
+  padding: 40px 20px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.admin-table th, .admin-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  font-size: 14px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.admin-table th {
+  background: #007bff;
+  color: white;
+}
+
+.admin-table td img {
+  height: 40px;
+  border-radius: 4px;
+}
+
+button.action {
+  margin: 0 5px;
+  padding: 4px 8px;
+  font-size: 13px;
+  border: none;
+  cursor: pointer;
+}
+
+button.edit {
+  background: #ffc107;
+  color: #000;
+}
+
+button.delete {
+  background: #dc3545;
+  color: #fff;
+}

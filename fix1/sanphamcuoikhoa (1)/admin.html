@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haravan - Admin CRUD</title>
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="header__logo">
+        <img src="image/logo_web-removebg-preview.png" alt="Haravan"> Haravan Admin
+      </a>
+      <nav class="header__nav">
+        <a href="logout.html" id="logoutBtn">Đăng xuất</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="admin-main">
+    <h2>Quản lý Sản phẩm (cards)</h2>
+    <form id="addCardForm">
+      <input type="text" id="cardTitle" placeholder="Tên sản phẩm" required>
+      <input type="text" id="cardImage" placeholder="Link ảnh" required>
+      <input type="text" id="cardTags" placeholder="Tags (cách nhau bằng dấu phẩy)">
+      <input type="text" id="cardBadge" placeholder="Badge (Mới/Hot/Premium)">
+      <button type="submit">Thêm sản phẩm</button>
+    </form>
+
+    <table class="admin-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Tiêu đề</th>
+          <th>Ảnh</th>
+          <th>Tags</th>
+          <th>Badge</th>
+          <th>Hành động</th>
+        </tr>
+      </thead>
+      <tbody id="cardsTable"></tbody>
+    </table>
+
+    <h2>Tính năng nổi bật (slide-cards)</h2>
+    <form id="addSlideForm">
+      <input type="text" id="slideTitle" placeholder="Tiêu đề tính năng" required>
+      <input type="text" id="slideImage" placeholder="Link ảnh" required>
+      <input type="text" id="slideDescription" placeholder="Mô tả">
+      <input type="text" id="slideBadge" placeholder="Badge (NEW)">
+      <button type="submit">Thêm tính năng</button>
+    </form>
+
+    <table class="admin-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Tiêu đề</th>
+          <th>Ảnh</th>
+          <th>Mô tả</th>
+          <th>Badge</th>
+          <th>Hành động</th>
+        </tr>
+      </thead>
+      <tbody id="slidesTable"></tbody>
+    </table>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

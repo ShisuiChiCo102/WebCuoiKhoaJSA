@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head><title>Trang chủ</title></head>
+<body>
+  <h1>TRANG CHỦ</h1>
+  <div id="userInfo">Đang tải...</div>
+  <hr>
+  <a href="login.html">Đăng nhập</a> | <a href="register.html">Đăng ký</a>
+
+  <script src="main.js"></script>
+  <script>
+    const user = JSON.parse(localStorage.getItem('haravan_user'));
+    if (user) {
+      document.getElementById('userInfo').innerHTML = 
+        `Đã đăng nhập: <strong>${user.name}</strong> (${user.gmail}) 
+         <button onclick="logout()">Đăng xuất</button>`;
+    } else {
+      document.getElementById('userInfo').textContent = 'Bạn chưa đăng nhập';
+    }
+
+    function logout() {
+      localStorage.removeItem('haravan_user');
+      location.reload();
+    }
+  </script>
+</body>
+</html>

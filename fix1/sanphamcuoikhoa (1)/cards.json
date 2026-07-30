@@ -1,0 +1,529 @@
+{
+  "cards": [
+    {
+      "id": "1",
+      "title": "Shop Thời Trang",
+      "image": "image/top-giao-dien-website-thoi-trang-2.webp",
+      "tags": [
+        "Thời trang",
+        "Nữ",
+        "Bán lẻ"
+      ],
+      "badge": "Mới"
+    },
+    {
+      "id": "2",
+      "title": "Ẩm Thực & Nhà Hàng",
+      "image": "image/poco-food-wordpress-theme.jpg",
+      "tags": [
+        "Ẩm thực",
+        "F&B"
+      ],
+      "badge": null
+    },
+    {
+      "id": "3",
+      "title": "Mỹ Phẩm Cao Cấp",
+      "image": "image/giai-phap-thiet-ke-website-my-pham-5.webp",
+      "tags": [
+        "Mỹ phẩm",
+        "Làm đẹp"
+      ],
+      "badge": "Hot"
+    },
+    {
+      "id": "4",
+      "title": "Điện Tử Thông Minh",
+      "image": "image/OIP.jpg",
+      "tags": [
+        "Công nghệ",
+        "Điện tử"
+      ],
+      "badge": null
+    },
+    {
+      "id": "5",
+      "title": "Nội Thất Sang Trọng",
+      "image": "image/noithat30.jpg",
+      "tags": [
+        "Nội thất",
+        "Nhà cửa"
+      ],
+      "badge": "Premium"
+    },
+    {
+      "id": "6",
+      "title": "Thực Phẩm Sạch",
+      "image": "image/thiet-ke-website-thuc-pham-sach-1024x632.jpeg",
+      "tags": [
+        "Thực phẩm",
+        "Organic"
+      ],
+      "badge": null
+    }
+  ],
+  "users": [
+    {
+      "id": "9e65",
+      "name": "Vương Bửu Thạch",
+      "gmail": "buuthach@gmail.com",
+      "password": "bt@12345",
+      "role": "admin"
+    },
+    {
+      "id": "77ed",
+      "name": "Somebody",
+      "gmail": "acb@gmail.com",
+      "password": "12312312",
+      "role": "customer"
+    },
+    {
+      "id": "56f0",
+      "name": "Đội",
+      "gmail": "buuthach74@gmail.com",
+      "password": "111111",
+      "role": "customer"
+    },
+    {
+      "id": "0a41",
+      "name": "Vuong Buu Thach",
+      "gmail": "buuthach2010@gmail.com",
+      "password": "123456",
+      "role": "customer"
+    }
+  ],
+  "temp": [
+    {
+      "id": "1",
+      "title": "Thời Trang Nữ Cao Cấp",
+      "image": "image/top-giao-dien-website-thoi-trang-2.webp",
+      "tags": [
+        "Thời trang",
+        "Nữ"
+      ],
+      "badge": "Mới"
+    },
+    {
+      "id": "2",
+      "title": "Ẩm Thực & Nhà Hàng",
+      "image": "image/poco-food-wordpress-theme.jpg",
+      "tags": [
+        "Ẩm thực",
+        "F&B"
+      ],
+      "badge": "Hot"
+    },
+    {
+      "id": "3",
+      "title": "Mỹ Phẩm Thiên Nhiên",
+      "image": "image/giai-phap-thiet-ke-website-my-pham-5.webp",
+      "tags": [
+        "Mỹ phẩm",
+        "Làm đẹp"
+      ],
+      "badge": "Premium"
+    },
+    {
+      "id": "4",
+      "title": "Điện Máy - Công Nghệ",
+      "image": "image/OIP.jpg",
+      "tags": [
+        "Công nghệ",
+        "Điện tử"
+      ],
+      "badge": null
+    },
+    {
+      "id": "5",
+      "title": "Nội Thất Hiện Đại",
+      "image": "image/noithat30.jpg",
+      "tags": [
+        "Nội thất",
+        "Nhà cửa"
+      ],
+      "badge": "Mới"
+    },
+    {
+      "id": "6",
+      "title": "Thực Phẩm Sạch Organic",
+      "image": "image/thiet-ke-website-thuc-pham-sach-1024x632.jpeg",
+      "tags": [
+        "Thực phẩm",
+        "Organic"
+      ],
+      "badge": null
+    },
+    {
+      "id": "7",
+      "title": "Trang Sức & Đồng Hồ",
+      "image": "/image/templates/đồng hồ và trang sức.png",
+      "tags": [
+        "Trang sức",
+        "Phụ kiện"
+      ],
+      "badge": "Hot"
+    },
+    {
+      "id": "8",
+      "title": "Gym & Fitness",
+      "image": "image/templates/gym và fitness.png",
+      "tags": [
+        "Thể thao",
+        "Fitness"
+      ],
+      "badge": null
+    },
+    {
+      "id": "9",
+      "title": "Coffee Shop Sang Trọng",
+      "image": "image/templates/cà phê.png",
+      "tags": [
+        "Cafe",
+        "F&B"
+      ],
+      "badge": "Mới"
+    },
+    {
+      "id": "10",
+      "title": "Spa & Thẩm Mỹ Viện",
+      "image": "image/templates/spa và thẩm mĩ.jpg",
+      "tags": [
+        "Spa",
+        "Làm đẹp"
+      ],
+      "badge": "Premium"
+    },
+    {
+      "id": "11",
+      "title": "Khách Sạn & Resort",
+      "image": "image/templates/khách sạn và resort.png",
+      "tags": [
+        "Du lịch",
+        "Khách sạn"
+      ],
+      "badge": null
+    },
+    {
+      "id": "12",
+      "title": "Shop Mẹ & Bé",
+      "image": "image/templates/mẹ và bé.png",
+      "tags": [
+        "Mẹ & Bé",
+        "Trẻ em"
+      ],
+      "badge": "Hot"
+    },
+    {
+      "id": "13",
+      "title": "Thời Trang Nam",
+      "image": "image/templates/thời trang nam.png",
+      "tags": [
+        "Thời trang",
+        "Nam"
+      ],
+      "badge": null
+    },
+    {
+      "id": "14",
+      "title": "Nhà Sách Online",
+      "image": "image/templates/nhà sách.png",
+      "tags": [
+        "Sách",
+        "Giáo dục"
+      ],
+      "badge": "Mới"
+    },
+    {
+      "id": "15",
+      "title": "Đồ Gia Dụng",
+      "image": "image/templates/đồ gia dụng.png",
+      "tags": [
+        "Gia dụng",
+        "Nhà cửa"
+      ],
+      "badge": null
+    },
+    {
+      "id": "16",
+      "title": "Siêu Thị Mini",
+      "image": "image/templates/siêu thị mini.png",
+      "tags": [
+        "Bán lẻ",
+        "Tạp hóa"
+      ],
+      "badge": "Hot"
+    },
+    {
+      "id": "17",
+      "title": "Thú Cưng Pet Shop",
+      "image": "image/templates/thú cưng.png",
+      "tags": [
+        "Thú cưng",
+        "Pet"
+      ],
+      "badge": null
+    },
+    {
+      "id": "18",
+      "title": "Đồng Hồ Cao Cấp",
+      "image": "image/templates/đồng hồ cao cấp.png",
+      "tags": [
+        "Đồng hồ",
+        "Phụ kiện"
+      ],
+      "badge": "Premium"
+    },
+    {
+      "id": "19",
+      "title": "Nước Hoa Chính Hãng",
+      "image": "image/templates/nước hoa.png",
+      "tags": [
+        "Nước hoa",
+        "Làm đẹp"
+      ],
+      "badge": "Mới"
+    },
+    {
+      "id": "20",
+      "title": "Bánh Ngọt & Bakery",
+      "image": "image/templates/bánh và bakery.png",
+      "tags": [
+        "Bánh ngọt",
+        "F&B"
+      ],
+      "badge": null
+    },
+    {
+      "id": "21",
+      "title": "Cửa Hàng Xe Máy",
+      "image": "image/templates/xe máy.png",
+      "tags": [
+        "Ô tô - Xe máy"
+      ],
+      "badge": null
+    },
+    {
+      "id": "22",
+      "title": "Thời Trang Trẻ Em",
+      "image": "image/templates/thời trang trẻ em.png",
+      "tags": [
+        "Trẻ em",
+        "Thời trang"
+      ],
+      "badge": "Hot"
+    },
+    {
+      "id": "23",
+      "title": "Đồ Chơi Trẻ Em",
+      "image": "image/templates/đồ chơi trẻ em.png",
+      "tags": [
+        "Đồ chơi",
+        "Trẻ em"
+      ],
+      "badge": null
+    },
+    {
+      "id": "24",
+      "title": "Vali & Túi Xách",
+      "image": "image/templates/vali và túi xách.png",
+      "tags": [
+        "Phụ kiện",
+        "Du lịch"
+      ],
+      "badge": "Mới"
+    },
+    {
+      "id": "25",
+      "title": "Nha Khoa Hiện Đại",
+      "image": "image/templates/nha khoa.png",
+      "tags": [
+        "Y tế",
+        "Nha khoa"
+      ],
+      "badge": null
+    },
+    {
+      "id": "26",
+      "title": "Cây Cảnh & Vườn Nhà",
+      "image": "image/templates/cây cảnh.png",
+      "tags": [
+        "Cây cảnh",
+        "Nhà vườn"
+      ],
+      "badge": "Premium"
+    },
+    {
+      "id": "27",
+      "title": "Điện Thoại & Phụ Kiện",
+      "image": "image/templates/điện thoại và phụ kiện.png",
+      "tags": [
+        "Công nghệ",
+        "Điện thoại"
+      ],
+      "badge": "Hot"
+    },
+    {
+      "id": "28",
+      "title": "Quần Áo Thể Thao",
+      "image": "image/templates/quần áo thể thao.png",
+      "tags": [
+        "Thể thao",
+        "Thời trang"
+      ],
+      "badge": null
+    },
+    {
+      "id": "29",
+      "title": "Hoa Tươi Online",
+      "image": "image/templates/hoa tươi.png",
+      "tags": [
+        "Hoa",
+        "Quà tặng"
+      ],
+      "badge": "Mới"
+    },
+    {
+      "id": "30",
+      "title": "Văn Phòng Phẩm",
+      "image": "image/templates/văn phòng phẩm.png",
+      "tags": [
+        "Văn phòng",
+        "Học tập"
+      ],
+      "badge": null
+    },
+    {
+      "id": "31",
+      "title": "Mắt Kính Cao Cấp",
+      "image": "image/templates/mắt kính.png",
+      "tags": [
+        "Mắt kính",
+        "Thời trang"
+      ],
+      "badge": null
+    },
+    {
+      "id": "32",
+      "title": "Đồ Da Thật",
+      "image": "image/templates/đồ da.png",
+      "tags": [
+        "Da thật",
+        "Thời trang"
+      ],
+      "badge": "Premium"
+    },
+    {
+      "id": "33",
+      "title": "Nội Thất Văn Phòng",
+      "image": "image/templates/nội thất văn phòng.png",
+      "tags": [
+        "Nội thất",
+        "Văn phòng"
+      ],
+      "badge": null
+    },
+    {
+      "id": "34",
+      "title": "Đồ Điện Gia Dụng",
+      "image": "image/templates/đồ điện gia dụng.png",
+      "tags": [
+        "Gia dụng",
+        "Điện máy"
+      ],
+      "badge": "Hot"
+    },
+    {
+      "id": "35",
+      "title": "Thực Phẩm Nhập Khẩu",
+      "image": "image/templates/thực phẩm nhập khẩu.png",
+      "tags": [
+        "Thực phẩm",
+        "Nhập khẩu"
+      ],
+      "badge": "Mới"
+    },
+    {
+      "id": "36",
+      "title": "Yoga & Thiền",
+      "image": "image/templates/yoga.png",
+      "tags": [
+        "Yoga",
+        "Sức khỏe"
+      ],
+      "badge": null
+    }
+  ],
+  "slide-cards": [
+    {
+      "id": "2",
+      "title": "Deal chồng deal",
+      "image": "image/slide-img1-deal.png",
+      "description": "Áp dụng nhiều khuyến mãi cùng lúc, linh hoạt ưu đãi.",
+      "badge": "NEW"
+    },
+    {
+      "id": "3",
+      "title": "Gửi chiến dịch Broadcast đa kênh",
+      "image": "image/slide-img3-broadcast.png",
+      "description": "Gửi qua Zalo ZNS & Email, đo lường hiệu quả dễ dàng.",
+      "badge": "NEW"
+    },
+    {
+      "id": "4",
+      "title": "Báo cáo khách hàng RFM 360 độ",
+      "image": "image/slide-img4-RFM.png",
+      "description": "Phân nhóm khách hàng để tối ưu chăm sóc và giữ chân.",
+      "badge": "NEW"
+    },
+    {
+      "id": "5",
+      "title": "Chiến dịch tin nhắn Facebook Messenger",
+      "image": "image/slide-img-8-facebook.webp",
+      "description": "Gửi tin nhắn đến khách cũ chỉ với số điện thoại hoặc email.",
+      "badge": "NEW"
+    },
+    {
+      "id": "6",
+      "title": "Tự động hóa kịch bản chăm sóc khách hàng",
+      "image": "image/slide-img2-VAT.png",
+      "description": "Thiết lập flow tự động gửi tin nhắn theo hành vi mua sắm.",
+      "badge": "NEW"
+    },
+    {
+      "id": "7",
+      "title": "Popup thông minh thu thập dữ liệu",
+      "image": "image/slide-img-5-quamly.webp",
+      "description": "Tăng tỷ lệ thu thập email/số điện thoại lên đến 5 lần.",
+      "badge": "NEW"
+    }
+  ],
+  "pro": [
+    {
+      "id": "1",
+      "name": "Nguyễn Văn Anh",
+      "position": "Chuyên gia tư vấn cao cấp",
+      "experience": "Hơn 15 năm kinh nghiệm trong lĩnh vực bất động sản và đầu tư",
+      "phone": "0901234567",
+      "email": "nguyenvana@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/1.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Trần Thị Bình",
+      "position": "Tư vấn viên chính",
+      "experience": "10 năm hỗ trợ khách hàng mua bán dự án lớn",
+      "phone": "0912345678",
+      "email": "tranthib@gmail.com",
+      "image": "https://randomuser.me/api/portraits/women/2.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Lê Văn Chương",
+      "position": "Chuyên gia pháp lý dự án",
+      "experience": "Chuyên xử lý hồ sơ pháp lý, chuyển nhượng hơn 12 năm",
+      "phone": "0923456789",
+      "email": "levanc@gmail.com",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg"
+    }
+  ]
+}
